@@ -1,6 +1,6 @@
 {
- "key": "ec386c79",
- "stars": 0,
+ "key": "7da38359",
+ "stars": 1,
  "contributions": 24,
  "repos": 2,
  "followers": 0,
@@ -110,7 +110,7 @@
    "url": "https://github.com/brechq/Voicely",
    "text": "Local Voice to text transcription, Offline, Free, No signup",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Kotlin",
    "topics": []
   },
